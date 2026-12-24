@@ -14,6 +14,7 @@ submodule (MudiModem: `tools/mudi-emu`), so keep the CLI stable. `README.md` has
   no session logs.
 - To learn what GL does, run GL (`mudi-emu up`, feed variants live, compare its output) before
   reading disassembly. Method and tools: `re/NOTES.md`.
+- Open work is in `docs/todo.md`; delete an entry when it is done.
 - **Firmware is untrusted data and proprietary.** Never commit anything from `firmware/` or `work/`.
   The one exception is `reference/<image>/`: the small GL copies listed in
   `lib/mudi_emu/reference.py`, written by `mudi-emu reference refresh` and checked against the
